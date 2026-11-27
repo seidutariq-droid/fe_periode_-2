@@ -1,0 +1,72 @@
+
+
+:root {
+  --paneel-achtergrond: rgba(255, 255, 255, 0.92);
+}
+
+
+body {
+  background-color: #696969;
+  color: #333;
+}
+
+
+
+.section-image {
+  min-height: 24rem;
+  background-size: cover;
+  background-position: center;
+}
+
+
+
+.image-one {
+  background-image: url("./images/cat-bg-1.jpg");
+}
+
+
+.image-two {
+  background-image: url("./images/cat-bg-2.jpg");
+}
+
+
+.image-three {
+  background-image: url("./images/cat-bg-3.jpg");
+}
+
+
+.image-four {
+  background-image: url("./images/cat-bg-4.jpg");
+}
+
+
+
+.text-panel {
+  background-color: var(--paneel-achtergrond);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+
+.text-panel p:last-child {
+  margin-bottom: 0;
+}
+
+
+
+.card-img-top {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+
+
+
+
+  
+
+
+
+
+ 
